@@ -47,7 +47,7 @@ SproutsData.charged_usd(page)   #=> "0.00595"
 ```elixir
 def deps do
   [
-    {:sprouts_data, github: "osintowl/sprouts_data", tag: "v0.1.0"},
+    {:sprouts_data, github: "osintowl/sprouts_data"},
     # optional: Jido actions, plugin and agent
     {:jido, "~> 2.4"}
   ]
