@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.1
+
+### Fixed
+
+- README and getting-started guide install from Hex (`{:sprouts_data, "~> 0.1"}`); added Hex and docs badges.
+
 ## v0.1.0
 
 Initial release.
