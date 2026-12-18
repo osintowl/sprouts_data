@@ -1,6 +1,8 @@
 # SproutsData for Elixir
 
 [![CI](https://github.com/osintowl/sprouts_data/actions/workflows/ci.yml/badge.svg)](https://github.com/osintowl/sprouts_data/actions/workflows/ci.yml)
+[![Hex.pm](https://img.shields.io/hexpm/v/sprouts_data.svg)](https://hex.pm/packages/sprouts_data)
+[![Docs](https://img.shields.io/badge/hex-docs-blue.svg)](https://hexdocs.pm/sprouts_data)
 [![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg)](LICENSE)
 
 An Elixir client for the [SproutsData API](https://dashboard.sproutsdata.ai/docs/api-reference/introduction): companies, people and
@@ -47,7 +49,7 @@ SproutsData.charged_usd(page)   #=> "0.00595"
 ```elixir
 def deps do
   [
-    {:sprouts_data, github: "osintowl/sprouts_data"},
+    {:sprouts_data, "~> 0.1"},
     # optional: Jido actions, plugin and agent
     {:jido, "~> 2.4"}
   ]
@@ -167,7 +169,8 @@ timeout settings that keep LLM agents from paying twice.
 | [Cookbook](guides/cookbook.md) | Talent flow, account lists, competitor maps, spend guard |
 | [Testing your code](guides/testing.md) | Stubbing the API with `Req.Test` |
 
-The API reference for each module is in the generated docs (`mix docs`).
+The full documentation, including the API reference for every module, is on
+[HexDocs](https://hexdocs.pm/sprouts_data).
 
 ## Modules
 

@@ -17,9 +17,7 @@ Add the package to `mix.exs`:
 ```elixir
 def deps do
   [
-    {:sprouts_data, github: "osintowl/sprouts_data"}
-    # once published to Hex:
-    # {:sprouts_data, "~> 0.1"}
+    {:sprouts_data, "~> 0.1"}
   ]
 end
 ```
