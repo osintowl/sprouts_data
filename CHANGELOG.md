@@ -1,13 +1,10 @@
 # Changelog
 
-All notable changes to this project are documented here. This project follows
-[Semantic Versioning](https://semver.org/).
-
-## v0.1.0 (2026-12-18)
+## v0.1.0
 
 Initial release.
 
-### Added
+### New
 
 - `SproutsData.Client` with key resolution from options, app config or `SPROUTS_API_KEY`.
 - Every documented public operation of the SproutsData API, grouped by area: `Search`, `Similar`,
@@ -27,7 +24,7 @@ Initial release.
 - Guides: getting started, searching, companies and people, agent runs, enrichment, lists
   and exports, endpoints, errors/retries/billing, Jido, cookbook, testing.
 
-### Verified against the live API
+### Verified
 
 69 of the 71 documented operations were called against the live API on 2026-12-18. The
 gaps:
